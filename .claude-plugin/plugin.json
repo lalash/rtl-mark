@@ -1,0 +1,12 @@
+{
+  "name": "rtl-mark",
+  "description": "Start every line of Persian or Arabic replies with the invisible RIGHT-TO-LEFT MARK (U+200F) so mixed English/RTL text displays correctly.",
+  "version": "1.0.0",
+  "author": {
+    "name": "lalash"
+  },
+  "homepage": "https://github.com/lalash/rtl-mark",
+  "repository": "https://github.com/lalash/rtl-mark",
+  "license": "MIT",
+  "keywords": ["rtl", "persian", "farsi", "arabic", "unicode", "bidi"]
+}

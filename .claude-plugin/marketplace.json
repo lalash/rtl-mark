@@ -1,0 +1,14 @@
+{
+  "name": "rtl-mark",
+  "owner": {
+    "name": "lalash"
+  },
+  "plugins": [
+    {
+      "name": "rtl-mark",
+      "source": "./",
+      "description": "Start every line of Persian or Arabic replies with the invisible RIGHT-TO-LEFT MARK (U+200F) so mixed English/RTL text displays correctly.",
+      "version": "1.0.0"
+    }
+  ]
+}
