@@ -1,0 +1,16 @@
+/* ==UserStyle==
+@name         rtl-mark: auto text direction
+@namespace    github.com/lalash/rtl-mark
+@version      1.0.0
+@description  Let each paragraph take its direction from its first letter, so Persian/Arabic lines (and lines starting with the RLM mark) display right-to-left on chat sites that force left-to-right.
+@author       lalash
+@license      MIT
+@homepageURL  https://github.com/lalash/rtl-mark
+==/UserStyle== */
+
+@-moz-document domain("chat.deepseek.com") {
+  p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th {
+    unicode-bidi: plaintext;
+    text-align: start;
+  }
+}

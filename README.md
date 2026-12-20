@@ -64,7 +64,7 @@ start every paragraph, line and list item with the invisible
 RIGHT-TO-LEFT MARK character (Unicode U+200F, RLM), so lines that begin
 with an English word or a number still display right-to-left.
 In list items and headings, put it right after the Markdown marker
-(for example "- " then U+200F).
+(for example "- " then U+200F), never before the marker.
 Never put it inside code blocks, inline code, commands, file paths,
 URLs or email addresses. Do not use it in replies written only in English.
 If you understand, reply with a short OK in Persian.
@@ -148,6 +148,52 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
 > [!NOTE]
 > ‏هوش مصنوعی‌های غیر از Claude ممکن است این کاراکتر نامرئی را گاهی جا بیندازند.
 
+<a id="deepseek"></a>
+
+## ‏🧩 DeepSeek و سایت‌هایی که باز هم چپ‌چین نشان می‌دهند
+
+‏بعضی سایت‌ها، مثل **DeepSeek**، کل جواب را از قبل «چپ‌به‌راست» تعیین می‌کنند. در این سایت‌ها هوش مصنوعی RLM را درست می‌گذارد، ولی سایت به آن توجه نمی‌کند. نتیجه این است که خط‌ها باز هم چپ‌چین می‌مانند و نقطه سر جای اشتباه می‌افتد.
+
+‏**چطور بفهمم مشکل از سایت است؟** متن جواب را کپی کنید و در یک Unicode inspector بچسبانید. اگر `U+200F` اول خط‌ها بود ولی صفحه هنوز چپ‌چین بود، مشکل از خود سایت است، نه از هوش مصنوعی.
+
+‏**راه‌حل:** افزونهٔ مرورگر [**Stylus**](https://github.com/openstyles/stylus) با یک کد CSS کوچک. این کد به مرورگر می‌گوید جهت هر خط را از روی اولین حرفش تشخیص بدهد.
+
+<details open>
+<summary dir="rtl">‏<b>روش ۱، نصب سریع</b></summary>
+<br>
+
+<ol dir="rtl">
+  <li>‏افزونهٔ <b>Stylus</b> را از فروشگاه افزونه‌های Chrome، Edge یا Firefox نصب کنید.</li>
+  <li>‏این لینک را باز کنید: <a href="https://raw.githubusercontent.com/lalash/rtl-mark/main/userstyles/rtl-auto.user.css"><code>rtl-auto.user.css</code></a></li>
+  <li>‏Stylus صفحهٔ نصب را باز می‌کند. دکمهٔ <b>Install</b> را بزنید.</li>
+  <li>‏صفحهٔ DeepSeek را رفرش کنید.</li>
+</ol>
+
+</details>
+
+<details>
+<summary dir="rtl">‏<b>روش ۲، دستی</b></summary>
+<br>
+
+<ol dir="rtl">
+  <li>‏افزونهٔ <b>Stylus</b> را نصب کنید.</li>
+  <li>‏سایت <code>chat.deepseek.com</code> را باز کنید، روی آیکون Stylus بزنید و <b>Write style for: chat.deepseek.com</b> را انتخاب کنید.</li>
+  <li>‏این کد را بچسبانید و ذخیره کنید، بعد صفحه را رفرش کنید:</li>
+</ol>
+
+```css
+p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+```
+
+</details>
+
+> [!TIP]
+> ‏یک مزیت دیگر هم دارد: خط‌های فارسی‌ای که با حرف فارسی شروع می‌شوند، حتی بدون RLM هم درست راست‌چین می‌شوند. خط‌های کاملاً انگلیسی هم چپ‌چین می‌مانند.
+> ‏اگر سایت دیگری هم همین مشکل را داشت، در روش ۲ به‌جای DeepSeek آدرس همان سایت را انتخاب کنید.
+
 ## ‏🗂️ فایل‌های مخزن
 
 <table dir="rtl">
@@ -155,6 +201,7 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
   <tr><td dir="ltr"><a href="skills/rtl-mark/SKILL.md"><code>skills/rtl-mark/SKILL.md</code></a></td><td>‏خود اسکیل</td></tr>
   <tr><td dir="ltr"><a href="custom-instructions.txt"><code>custom-instructions.txt</code></a></td><td>‏متن کوتاه برای ChatGPT، Gemini و بقیه</td></tr>
   <tr><td dir="ltr"><a href="INSTALL.md"><code>INSTALL.md</code></a></td><td>‏راهنمای نصب برای ایجنت‌ها</td></tr>
+  <tr><td dir="ltr"><a href="userstyles/rtl-auto.user.css"><code>userstyles/rtl-auto.user.css</code></a></td><td>‏کد Stylus برای DeepSeek</td></tr>
   <tr><td dir="ltr"><a href=".claude-plugin"><code>.claude-plugin/</code></a></td><td>‏تنظیمات پلاگین Claude Code</td></tr>
 </table>
 
@@ -182,6 +229,8 @@ Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash
 | ChatGPT, Gemini, Codex, Cursor… | Paste [`custom-instructions.txt`](custom-instructions.txt) into their custom instructions |
 
 **Just chatting, no agent?** Send the instruction block from the [💬 section](#chat) as the first message of a new chat, then keep chatting as usual. It lasts for that chat only.
+
+**Still left-aligned on DeepSeek?** Some chat sites force every reply left-to-right and ignore the mark. Install the [Stylus](https://github.com/openstyles/stylus) browser extension, then open [`rtl-auto.user.css`](https://raw.githubusercontent.com/lalash/rtl-mark/main/userstyles/rtl-auto.user.css) and click Install. It makes each paragraph take its direction from its first letter (see the [🧩 section](#deepseek)).
 
 > [!TIP]
 > Download the files instead of retyping them: the skill contains invisible `U+200F` characters.
