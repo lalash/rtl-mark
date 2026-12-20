@@ -46,6 +46,30 @@
 Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash/rtl-mark/main/INSTALL.md
 ```
 
+<a id="chat"></a>
+
+## ‏💬 بدون نصب: فقط در یک چت
+
+‏اگر با یک **چت‌بات معمولی** حرف می‌زنید (مثل ChatGPT، Gemini، DeepSeek یا سایت Claude) و ایجنت ندارید، لازم نیست چیزی نصب کنید:
+
+1. ‏یک چت جدید باز کنید.
+2. ‏متن زیر را کپی کنید (دکمهٔ کپی گوشهٔ کادر) و **به‌عنوان اولین پیام** بفرستید.
+3. ‏بعد از اینکه جواب «باشه» داد، چت را عادی و به فارسی ادامه دهید.
+
+```text
+For the rest of this chat: when you reply in Persian (Farsi) or Arabic, start every paragraph, line and list item with the invisible RIGHT-TO-LEFT MARK character (Unicode U+200F, RLM), so lines that begin with an English word or a number still display right-to-left. In list items and headings, put it right after the Markdown marker (for example "- " then U+200F). Never put it inside code blocks, inline code, commands, file paths, URLs or email addresses. Do not use it in replies written only in English. If you understand, reply with a short OK in Persian.
+```
+
+‏از آن به بعد، ادامهٔ چت این‌طوری می‌شود:
+
+<p align="center">
+  <img src="assets/chat.svg" alt="نمونهٔ گفتگو: اول متن دستورالعمل، بعد ادامهٔ چت با جواب‌های راست‌به‌چپ" width="100%">
+</p>
+
+> [!TIP]
+> ‏این روش فقط برای **همان چت** کار می‌کند. در هر چت جدید باید دوباره متن را بفرستید. در چت‌های خیلی طولانی هم اگر دیدید دیگر رعایت نمی‌کند، متن را یک بار دیگر بفرستید.
+> ‏برای اینکه **همیشه** فعال باشد، همین متن را در تنظیمات دائمی چت‌بات بگذارید (بخش بعد).
+
 ## ‏📦 نصب دستی
 
 <details>
@@ -144,6 +168,8 @@ Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash
 | Claude Code (skill file) | Download [`SKILL.md`](skills/rtl-mark/SKILL.md) to `~/.claude/skills/rtl-mark/SKILL.md` |
 | Claude.ai | Upload a zip of `skills/rtl-mark` under Settings → Capabilities → Skills |
 | ChatGPT, Gemini, Codex, Cursor… | Paste [`custom-instructions.txt`](custom-instructions.txt) into their custom instructions |
+
+**Just chatting, no agent?** Send the instruction block from the [💬 section](#chat) as the first message of a new chat, then keep chatting as usual. It lasts for that chat only.
 
 > [!TIP]
 > Download the files instead of retyping them: the skill contains invisible `U+200F` characters.

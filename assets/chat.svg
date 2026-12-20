@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-label="Sample chat: paste the instruction first, then keep chatting; replies come out right-to-left">
+  <defs>
+    <linearGradient id="user" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="580" rx="24" fill="#0f172a"/>
+
+  <g font-family="Vazirmatn, 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif">
+
+    <!-- step 1 -->
+    <rect x="890" y="22" width="270" height="34" rx="17" fill="#312e81"/>
+    <circle cx="1141" cy="39" r="13" fill="#a5b4fc"/>
+    <text x="1141" y="45" text-anchor="middle" font-size="17" font-weight="700" fill="#1e1b4b">۱</text>
+    <text x="1120" y="46" direction="rtl" text-anchor="start" font-size="17" fill="#e0e7ff">متن دستورالعمل را بفرستید</text>
+
+    <!-- user: pasted instruction -->
+    <rect x="600" y="70" width="560" height="104" rx="20" fill="url(#user)"/>
+    <g font-family="'Segoe UI', Arial, sans-serif" font-size="18" fill="#ffffff">
+      <text x="625" y="104">When you reply in Persian (Farsi) or Arabic, start every</text>
+      <text x="625" y="132">paragraph, line and list item with the invisible</text>
+      <text x="625" y="160" fill-opacity="0.75">RIGHT-TO-LEFT MARK (U+200F)…</text>
+    </g>
+
+    <!-- assistant: ok -->
+    <circle cx="66" cy="222" r="22" fill="#d97757"/>
+    <text x="66" y="229" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">AI</text>
+    <rect x="102" y="196" width="400" height="54" rx="20" fill="#1e293b" stroke="#334155"/>
+    <text x="480" y="230" direction="rtl" text-anchor="start" font-size="20" fill="#e2e8f0">باشه، از این به بعد رعایت می‌کنم.</text>
+
+    <!-- step 2 -->
+    <rect x="820" y="278" width="340" height="34" rx="17" fill="#312e81"/>
+    <circle cx="1141" cy="295" r="13" fill="#a5b4fc"/>
+    <text x="1141" y="301" text-anchor="middle" font-size="17" font-weight="700" fill="#1e1b4b">۲</text>
+    <text x="1120" y="302" direction="rtl" text-anchor="start" font-size="17" fill="#e0e7ff">بعد از آن، چت را عادی ادامه دهید</text>
+
+    <!-- user: question -->
+    <rect x="800" y="326" width="360" height="54" rx="20" fill="url(#user)"/>
+    <text x="1138" y="360" direction="rtl" text-anchor="start" font-size="20" fill="#ffffff">فرق HDMI و DisplayPort چیه؟</text>
+
+    <!-- assistant: RTL answer -->
+    <circle cx="66" cy="424" r="22" fill="#d97757"/>
+    <text x="66" y="431" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">AI</text>
+    <rect x="102" y="398" width="620" height="150" rx="20" fill="#1e293b" stroke="#4ade80" stroke-opacity="0.6"/>
+    <g font-size="20" fill="#e2e8f0">
+      <text x="690" y="438" direction="rtl" text-anchor="start">HDMI بیشتر برای تلویزیون استفاده می‌شود.</text>
+      <text x="690" y="478" direction="rtl" text-anchor="start">DisplayPort بیشتر برای مانیتور کامپیوتر است.</text>
+      <text x="690" y="518" direction="rtl" text-anchor="start">USB-C هم می‌تواند تصویر بفرستد.</text>
+    </g>
+    <g fill="#67e8f9">
+      <rect x="698" y="418" width="4" height="26" rx="2"/>
+      <rect x="698" y="458" width="4" height="26" rx="2"/>
+      <rect x="698" y="498" width="4" height="26" rx="2"/>
+    </g>
+  </g>
+
+  <!-- legend -->
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="15" fill="#94a3b8">
+    <rect x="760" y="506" width="4" height="20" rx="2" fill="#67e8f9"/>
+    <text x="774" y="522">= invisible RLM at the start of each line</text>
+  </g>
+</svg>
