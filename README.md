@@ -1,41 +1,59 @@
-# rtl-mark
+<p align="center">
+  <img src="assets/banner.svg" alt="rtl-mark" width="100%">
+</p>
 
-‏اسکیلی برای هوش مصنوعی‌ها که اول هر خط از جواب‌های **فارسی** و **عربی** یک کاراکتر نامرئی **RLM** (U+200F، Right-to-Left Mark) می‌گذارد. با این کار، خط‌هایی که با کلمهٔ انگلیسی یا عدد شروع می‌شوند هم درست و راست‌به‌چپ نمایش داده می‌شوند.
+<p align="center">
+  <a href="https://github.com/lalash/rtl-mark/blob/main/LICENSE"><img src="https://img.shields.io/github/license/lalash/rtl-mark?style=for-the-badge&color=6366f1" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/Claude_Code-Skill_%2B_Plugin-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code skill and plugin">
+  <img src="https://img.shields.io/badge/Unicode-U%2B200F-0891b2?style=for-the-badge" alt="Unicode U+200F">
+  <a href="https://github.com/lalash/rtl-mark/stargazers"><img src="https://img.shields.io/github/stars/lalash/rtl-mark?style=for-the-badge&color=f59e0b" alt="GitHub stars"></a>
+</p>
 
-*An AI skill that starts every line of Persian or Arabic replies with the invisible RIGHT-TO-LEFT MARK (U+200F), so mixed English/RTL text displays correctly. [English below](#english).*
+<p align="center">
+  <b>فارسی</b> &nbsp;·&nbsp; <a href="#english">English</a>
+</p>
 
-## ‏سریع‌ترین راه: نصب با ایجنت
+<h3 align="center" dir="rtl">‏متن فارسی و عربی را در جواب هر هوش مصنوعی، مرتب و راست‌به‌چپ ببینید</h3>
 
-‏این جمله را به ایجنت خود (Claude Code، Codex، Cursor و...) بدهید:
+---
+
+## ‏✨ این اسکیل چه کار می‌کند؟
+
+‏وقتی یک خط فارسی با **کلمهٔ انگلیسی یا عدد** شروع شود، خیلی از برنامه‌ها کل خط را چپ‌به‌راست حساب می‌کنند. نتیجه؟ خط چپ‌چین می‌شود و نقطه، پرانتز و علامت سؤال سر جای اشتباه می‌افتند.
+
+‏**rtl-mark** به هوش مصنوعی یاد می‌دهد که اول هر خط از جواب‌های فارسی و عربی یک کاراکتر نامرئی به اسم **RLM** (`U+200F`) بگذارد. این کاراکتر دیده نمی‌شود و جایی نمی‌گیرد. فقط به برنامه می‌گوید: «این خط راست‌به‌چپ است».
+
+<p align="center">
+  <img src="assets/demo.svg" alt="مقایسهٔ متن بدون RLM و با RLM" width="100%">
+</p>
+
+| | |
+|:---:|:---:|
+| ‏🫥 **نامرئی**<br>‏هیچ تغییری در ظاهر متن نمی‌بینید | ‏🛡️ **امن برای کد**<br>‏داخل کد، دستور، آدرس و لینک هرگز گذاشته نمی‌شود |
+| ‏🌍 **همه‌جا**<br>‏Claude، ChatGPT، Gemini، Cursor، Codex و... | ‏⚡ **نصب یک‌خطی**<br>‏فقط یک لینک به ایجنت‌تان بدهید |
+
+## ‏🚀 نصب در یک خط
+
+‏این جمله را به ایجنت خود (Claude Code، Codex، Cursor و...) بدهید. خودش بقیهٔ کار را انجام می‌دهد:
 
 ```text
 Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash/rtl-mark/main/INSTALL.md
 ```
 
-‏ایجنت خودش تشخیص می‌دهد کدام روش نصب برایش مناسب است و اسکیل را نصب می‌کند.
+## ‏📦 نصب دستی
 
-## ‏مشکل چیست؟
+<details>
+<summary dir="rtl">‏<b>Claude Code</b>: به‌صورت پلاگین یا فایل اسکیل</summary>
+<br>
 
-‏وقتی یک خط فارسی با کلمهٔ انگلیسی شروع شود، خیلی از برنامه‌ها کل خط را چپ‌به‌راست حساب می‌کنند. نتیجه این است که خط چپ‌چین می‌شود و نقطه، پرانتز یا علامت سؤال سر جای اشتباه می‌افتد.
-
-| ‏بدون RLM | ‏با RLM |
-|---|---|
-| `Windows 11 سیستم‌عامل جدید است.` ← ممکن است چپ‌چین و به‌هم‌ریخته شود | ‏`Windows 11 سیستم‌عامل جدید است.` ← راست‌چین و مرتب |
-
-‏کاراکتر RLM دیده نمی‌شود و جایی هم نمی‌گیرد. فقط به برنامه می‌گوید «این خط راست‌به‌چپ است».
-
-## ‏نصب دستی
-
-### Claude Code
-
-‏روش ۱، به‌صورت پلاگین. این دو دستور را داخل Claude Code تایپ کنید:
+‏**روش ۱، پلاگین.** این دو دستور را داخل Claude Code تایپ کنید:
 
 ```text
 /plugin marketplace add lalash/rtl-mark
 /plugin install rtl-mark@rtl-mark
 ```
 
-‏روش ۲، کپی مستقیم فایل. در PowerShell (ویندوز):
+‏**روش ۲، فایل اسکیل.** در PowerShell (ویندوز):
 
 ```powershell
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.claude\skills\rtl-mark" | Out-Null
@@ -49,30 +67,45 @@ mkdir -p ~/.claude/skills/rtl-mark
 curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mark/SKILL.md -o ~/.claude/skills/rtl-mark/SKILL.md
 ```
 
-‏اسکیل در **جلسه‌های جدید** فعال می‌شود. برای اجرای دستی هم می‌توانید `/rtl-mark` را تایپ کنید.
+‏اسکیل در **جلسه‌های جدید** فعال می‌شود. برای اجرای دستی، `/rtl-mark` را تایپ کنید.
 
-### ‏سایت و اپ Claude
+</details>
 
-‏- **به‌صورت اسکیل:** پوشهٔ `skills/rtl-mark` را zip کنید و در Settings ← Capabilities ← Skills آپلود کنید.
-‏- **برای اینکه همیشه فعال باشد:** متن [`custom-instructions.txt`](custom-instructions.txt) را در Settings ← Your Claude ← Instructions بچسبانید.
+<details>
+<summary dir="rtl">‏<b>سایت و اپ Claude</b> (claude.ai)</summary>
+<br>
 
-### ‏ChatGPT، Gemini و بقیه
+‏- **به‌صورت اسکیل:** پوشهٔ [`skills/rtl-mark`](skills/rtl-mark) را zip کنید و در **Settings ← Capabilities ← Skills** آپلود کنید.
+‏- **برای اینکه همیشه فعال باشد:** متن [`custom-instructions.txt`](custom-instructions.txt) را در **Settings ← Your Claude ← Instructions** بچسبانید.
 
-‏این سرویس‌ها اسکیل ندارند. متن [`custom-instructions.txt`](custom-instructions.txt) را در بخش دستورالعمل دائمی‌شان بچسبانید:
+</details>
 
-‏- **ChatGPT:** Settings ← Personalization ← Custom instructions
-‏- **Gemini:** Settings ← Saved info
-‏- **Codex CLI:** آخر فایل `~/.codex/AGENTS.md`
-‏- **Gemini CLI:** آخر فایل `~/.gemini/GEMINI.md`
-‏- **Cursor:** Settings ← Rules ← User Rules
+<details>
+<summary dir="rtl">‏<b>ChatGPT، Gemini، Codex، Cursor</b> و بقیه</summary>
+<br>
 
-## ‏چطور مطمئن شوم کار می‌کند؟
+‏این‌ها اسکیل ندارند. متن [`custom-instructions.txt`](custom-instructions.txt) را در بخش دستورالعمل دائمی‌شان بچسبانید:
 
-‏به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد. متن جواب را کپی کنید و در یک سایت Unicode inspector بچسبانید. باید `U+200F` را اول هر خط ببینید.
+| ‏سرویس | ‏کجا بچسبانم؟ |
+|---|---|
+| ‏**ChatGPT** | ‏Settings ← Personalization ← Custom instructions |
+| ‏**Gemini** | ‏Settings ← Saved info |
+| ‏**Codex CLI** | ‏آخر فایل `~/.codex/AGENTS.md` |
+| ‏**Gemini CLI** | ‏آخر فایل `~/.gemini/GEMINI.md` |
+| ‏**Cursor** | ‏Settings ← Rules ← User Rules |
 
-‏هوش مصنوعی‌های غیر از Claude ممکن است این کاراکتر نامرئی را گاهی جا بیندازند.
+</details>
 
-## ‏فایل‌ها
+## ‏✅ از کجا بفهمم کار می‌کند؟
+
+‏1. به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد.
+‏2. متن جواب را کپی کنید و در یک سایت **Unicode inspector** بچسبانید.
+‏3. باید `U+200F` را اول هر خط ببینید.
+
+> [!NOTE]
+> ‏هوش مصنوعی‌های غیر از Claude ممکن است این کاراکتر نامرئی را گاهی جا بیندازند.
+
+## ‏🗂️ فایل‌های مخزن
 
 | ‏فایل | ‏کاربرد |
 |---|---|
@@ -83,27 +116,34 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
 
 ---
 
-## English
+<a id="english"></a>
 
-**rtl-mark** makes an AI assistant put the invisible RIGHT-TO-LEFT MARK (U+200F) at the start of every line of Persian (Farsi) or Arabic replies, so lines that begin with an English word or a number still display right-to-left. It never puts the mark inside code, commands, paths or URLs.
+## 🇬🇧 English
 
-### Install with an agent
+**rtl-mark** makes an AI assistant put the invisible RIGHT-TO-LEFT MARK (`U+200F`) at the start of every line of Persian (Farsi) or Arabic replies, so lines that begin with an English word or a number still display right-to-left, with punctuation in the right place. It never puts the mark inside code, commands, paths or URLs.
 
-Give your coding agent this one line:
+**Install with an agent.** Give your coding agent this one line:
 
 ```text
 Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash/rtl-mark/main/INSTALL.md
 ```
 
-### Install by hand
+**Install by hand.**
 
-- **Claude Code (plugin):** `/plugin marketplace add lalash/rtl-mark`, then `/plugin install rtl-mark@rtl-mark`
-- **Claude Code (skill file):** download [`skills/rtl-mark/SKILL.md`](skills/rtl-mark/SKILL.md) to `~/.claude/skills/rtl-mark/SKILL.md`
-- **Claude.ai:** zip `skills/rtl-mark` and upload it under Settings → Capabilities → Skills, or paste [`custom-instructions.txt`](custom-instructions.txt) into Settings → Your Claude → Instructions
-- **ChatGPT, Gemini, Codex CLI, Gemini CLI, Cursor:** paste [`custom-instructions.txt`](custom-instructions.txt) into their custom instructions or global rules file
+| Where | How |
+|---|---|
+| Claude Code (plugin) | `/plugin marketplace add lalash/rtl-mark` then `/plugin install rtl-mark@rtl-mark` |
+| Claude Code (skill file) | Download [`SKILL.md`](skills/rtl-mark/SKILL.md) to `~/.claude/skills/rtl-mark/SKILL.md` |
+| Claude.ai | Upload a zip of `skills/rtl-mark` under Settings → Capabilities → Skills |
+| ChatGPT, Gemini, Codex, Cursor… | Paste [`custom-instructions.txt`](custom-instructions.txt) into their custom instructions |
 
-Download files rather than retyping them: the skill contains invisible U+200F characters.
+> [!TIP]
+> Download the files instead of retyping them: the skill contains invisible `U+200F` characters.
 
-## License
+---
 
-MIT
+<p align="center" dir="rtl">
+  ‏اگر به دردتان خورد، با یک ⭐ حمایت کنید
+  <br>
+  <sub>MIT License · made for Persian &amp; Arabic speakers</sub>
+</p>

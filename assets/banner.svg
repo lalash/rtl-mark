@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="rtl-mark: invisible U+200F for correct Persian and Arabic text">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="0.55" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#ffffff" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#dots)"/>
+  <circle cx="1080" cy="60" r="190" fill="#22d3ee" fill-opacity="0.10"/>
+  <circle cx="120" cy="330" r="150" fill="#a78bfa" fill-opacity="0.12"/>
+
+  <!-- left: title -->
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <text x="80" y="150" font-size="84" font-weight="800" fill="#ffffff" letter-spacing="-2">rtl-mark</text>
+    <rect x="84" y="172" width="150" height="6" rx="3" fill="url(#glow)"/>
+    <text x="80" y="232" font-size="28" fill="#e0e7ff">Invisible <tspan font-family="Consolas, 'SF Mono', Menlo, monospace" fill="#67e8f9">U+200F</tspan> for clean</text>
+    <text x="80" y="272" font-size="28" fill="#e0e7ff">Persian &amp; Arabic text in every AI</text>
+  </g>
+
+  <!-- right: chat bubble mock -->
+  <g transform="translate(660 70)">
+    <rect width="460" height="220" rx="22" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.25"/>
+    <g font-family="Vazirmatn, 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif" font-size="25" fill="#ffffff">
+      <text x="425" y="62" direction="rtl" text-anchor="start">Windows 11 سیستم‌عامل جدید است.</text>
+      <text x="425" y="112" direction="rtl" text-anchor="start">Chrome مرورگر محبوبی است!</text>
+      <text x="425" y="162" direction="rtl" text-anchor="start">HDMI یا DisplayPort؟</text>
+    </g>
+    <!-- RLM markers at line starts -->
+    <g fill="#67e8f9">
+      <rect x="432" y="40" width="4" height="28" rx="2"/>
+      <rect x="432" y="90" width="4" height="28" rx="2"/>
+      <rect x="432" y="140" width="4" height="28" rx="2"/>
+    </g>
+    <g font-family="Consolas, 'SF Mono', Menlo, monospace" font-size="15" fill="#a5f3fc">
+      <rect x="300" y="186" width="134" height="24" rx="12" fill="#0e7490" fill-opacity="0.7"/>
+      <text x="367" y="203" text-anchor="middle">RLM ← U+200F</text>
+    </g>
+  </g>
+</svg>
