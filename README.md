@@ -27,10 +27,16 @@
   <img src="assets/demo.svg" alt="مقایسهٔ متن بدون RLM و با RLM" width="100%">
 </p>
 
-| | |
-|:---:|:---:|
-| ‏🫥 **نامرئی**<br>‏هیچ تغییری در ظاهر متن نمی‌بینید | ‏🛡️ **امن برای کد**<br>‏داخل کد، دستور، آدرس و لینک هرگز گذاشته نمی‌شود |
-| ‏🌍 **همه‌جا**<br>‏Claude، ChatGPT، Gemini، Cursor، Codex و... | ‏⚡ **نصب یک‌خطی**<br>‏فقط یک لینک به ایجنت‌تان بدهید |
+<table align="center" dir="rtl">
+  <tr>
+    <td align="center" width="50%">‏🫥 <b>نامرئی</b><br>‏هیچ تغییری در ظاهر متن نمی‌بینید</td>
+    <td align="center" width="50%">‏🛡️ <b>امن برای کد</b><br>‏داخل کد، دستور، آدرس و لینک هرگز گذاشته نمی‌شود</td>
+  </tr>
+  <tr>
+    <td align="center">‏🌍 <b>همه‌جا</b><br>‏Claude، ChatGPT، Gemini، Cursor، Codex و...</td>
+    <td align="center">‏⚡ <b>نصب یک‌خطی</b><br>‏فقط یک لینک به ایجنت‌تان بدهید</td>
+  </tr>
+</table>
 
 ## ‏🚀 نصب در یک خط
 
@@ -75,8 +81,8 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
 <summary dir="rtl">‏<b>سایت و اپ Claude</b> (claude.ai)</summary>
 <br>
 
-‏- **به‌صورت اسکیل:** پوشهٔ [`skills/rtl-mark`](skills/rtl-mark) را zip کنید و در **Settings ← Capabilities ← Skills** آپلود کنید.
-‏- **برای اینکه همیشه فعال باشد:** متن [`custom-instructions.txt`](custom-instructions.txt) را در **Settings ← Your Claude ← Instructions** بچسبانید.
+- ‏**به‌صورت اسکیل:** پوشهٔ [`skills/rtl-mark`](skills/rtl-mark) را zip کنید و در **Settings → Capabilities → Skills** آپلود کنید.
+- ‏**برای اینکه همیشه فعال باشد:** متن [`custom-instructions.txt`](custom-instructions.txt) را در **Settings → Your Claude → Instructions** بچسبانید.
 
 </details>
 
@@ -86,33 +92,35 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
 
 ‏این‌ها اسکیل ندارند. متن [`custom-instructions.txt`](custom-instructions.txt) را در بخش دستورالعمل دائمی‌شان بچسبانید:
 
-| ‏سرویس | ‏کجا بچسبانم؟ |
-|---|---|
-| ‏**ChatGPT** | ‏Settings ← Personalization ← Custom instructions |
-| ‏**Gemini** | ‏Settings ← Saved info |
-| ‏**Codex CLI** | ‏آخر فایل `~/.codex/AGENTS.md` |
-| ‏**Gemini CLI** | ‏آخر فایل `~/.gemini/GEMINI.md` |
-| ‏**Cursor** | ‏Settings ← Rules ← User Rules |
+<table dir="rtl">
+  <tr><th>‏سرویس</th><th>‏کجا بچسبانم؟</th></tr>
+  <tr><td>‏<b>ChatGPT</b></td><td dir="ltr">Settings → Personalization → Custom instructions</td></tr>
+  <tr><td>‏<b>Gemini</b></td><td dir="ltr">Settings → Saved info</td></tr>
+  <tr><td>‏<b>Codex CLI</b></td><td>‏آخر فایل <code>~/.codex/AGENTS.md</code></td></tr>
+  <tr><td>‏<b>Gemini CLI</b></td><td>‏آخر فایل <code>~/.gemini/GEMINI.md</code></td></tr>
+  <tr><td>‏<b>Cursor</b></td><td dir="ltr">Settings → Rules → User Rules</td></tr>
+</table>
 
 </details>
 
 ## ‏✅ از کجا بفهمم کار می‌کند؟
 
-‏1. به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد.
-‏2. متن جواب را کپی کنید و در یک سایت **Unicode inspector** بچسبانید.
-‏3. باید `U+200F` را اول هر خط ببینید.
+1. ‏به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد.
+2. ‏متن جواب را کپی کنید و در یک سایت **Unicode inspector** بچسبانید.
+3. ‏باید `U+200F` را اول هر خط ببینید.
 
 > [!NOTE]
 > ‏هوش مصنوعی‌های غیر از Claude ممکن است این کاراکتر نامرئی را گاهی جا بیندازند.
 
 ## ‏🗂️ فایل‌های مخزن
 
-| ‏فایل | ‏کاربرد |
-|---|---|
-| [`skills/rtl-mark/SKILL.md`](skills/rtl-mark/SKILL.md) | ‏خود اسکیل |
-| [`custom-instructions.txt`](custom-instructions.txt) | ‏متن کوتاه برای ChatGPT، Gemini و بقیه |
-| [`INSTALL.md`](INSTALL.md) | ‏راهنمای نصب برای ایجنت‌ها |
-| [`.claude-plugin/`](.claude-plugin) | ‏تنظیمات پلاگین Claude Code |
+<table dir="rtl">
+  <tr><th>‏فایل</th><th>‏کاربرد</th></tr>
+  <tr><td dir="ltr"><a href="skills/rtl-mark/SKILL.md"><code>skills/rtl-mark/SKILL.md</code></a></td><td>‏خود اسکیل</td></tr>
+  <tr><td dir="ltr"><a href="custom-instructions.txt"><code>custom-instructions.txt</code></a></td><td>‏متن کوتاه برای ChatGPT، Gemini و بقیه</td></tr>
+  <tr><td dir="ltr"><a href="INSTALL.md"><code>INSTALL.md</code></a></td><td>‏راهنمای نصب برای ایجنت‌ها</td></tr>
+  <tr><td dir="ltr"><a href=".claude-plugin"><code>.claude-plugin/</code></a></td><td>‏تنظیمات پلاگین Claude Code</td></tr>
+</table>
 
 ---
 
