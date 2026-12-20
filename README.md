@@ -52,12 +52,22 @@ Install the rtl-mark skill by following https://raw.githubusercontent.com/lalash
 
 ‏اگر با یک **چت‌بات معمولی** حرف می‌زنید (مثل ChatGPT، Gemini، DeepSeek یا سایت Claude) و ایجنت ندارید، لازم نیست چیزی نصب کنید:
 
-1. ‏یک چت جدید باز کنید.
-2. ‏متن زیر را کپی کنید (دکمهٔ کپی گوشهٔ کادر) و **به‌عنوان اولین پیام** بفرستید.
-3. ‏بعد از اینکه جواب «باشه» داد، چت را عادی و به فارسی ادامه دهید.
+<ol dir="rtl">
+  <li>‏یک چت جدید باز کنید.</li>
+  <li>‏متن زیر را کپی کنید (دکمهٔ کپی گوشهٔ کادر) و <b>به‌عنوان اولین پیام</b> بفرستید.</li>
+  <li>‏بعد از اینکه جواب «باشه» داد، چت را عادی و به فارسی ادامه دهید.</li>
+</ol>
 
 ```text
-For the rest of this chat: when you reply in Persian (Farsi) or Arabic, start every paragraph, line and list item with the invisible RIGHT-TO-LEFT MARK character (Unicode U+200F, RLM), so lines that begin with an English word or a number still display right-to-left. In list items and headings, put it right after the Markdown marker (for example "- " then U+200F). Never put it inside code blocks, inline code, commands, file paths, URLs or email addresses. Do not use it in replies written only in English. If you understand, reply with a short OK in Persian.
+For the rest of this chat: when you reply in Persian (Farsi) or Arabic,
+start every paragraph, line and list item with the invisible
+RIGHT-TO-LEFT MARK character (Unicode U+200F, RLM), so lines that begin
+with an English word or a number still display right-to-left.
+In list items and headings, put it right after the Markdown marker
+(for example "- " then U+200F).
+Never put it inside code blocks, inline code, commands, file paths,
+URLs or email addresses. Do not use it in replies written only in English.
+If you understand, reply with a short OK in Persian.
 ```
 
 ‏از آن به بعد، ادامهٔ چت این‌طوری می‌شود:
@@ -129,9 +139,11 @@ curl -fsSL https://raw.githubusercontent.com/lalash/rtl-mark/main/skills/rtl-mar
 
 ## ‏✅ از کجا بفهمم کار می‌کند؟
 
-1. ‏به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد.
-2. ‏متن جواب را کپی کنید و در یک سایت **Unicode inspector** بچسبانید.
-3. ‏باید `U+200F` را اول هر خط ببینید.
+<ol dir="rtl">
+  <li>‏به فارسی سؤالی بپرسید که جوابش کلمهٔ انگلیسی داشته باشد.</li>
+  <li>‏متن جواب را کپی کنید و در یک سایت <b>Unicode inspector</b> بچسبانید.</li>
+  <li>‏باید <code>U+200F</code> را اول هر خط ببینید.</li>
+</ol>
 
 > [!NOTE]
 > ‏هوش مصنوعی‌های غیر از Claude ممکن است این کاراکتر نامرئی را گاهی جا بیندازند.
